@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>《式神小院》隐私政策</title>
+  <style>
+    :root {
+      --bg: #faf6ef;
+      --surface: #ffffff;
+      --surface-soft: #f5efe4;
+      --border: #e7dccb;
+      --text: #3a2f28;
+      --text-sub: #746458;
+      --accent: #b86b35;
+      --accent-soft: #fdf3e7;
+    }
+    * {
+      box-sizing: border-box;
+    }
+    html, body {
+      margin: 0;
+      padding: 0;
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "HarmonyOS Sans SC", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      font-size: 15px;
+      line-height: 1.75;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 28px 18px 48px;
+    }
+    .doc {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 32px 28px;
+      box-shadow: 0 4px 20px rgba(74, 53, 36, 0.05);
+    }
+    .doc-header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 20px;
+      margin-bottom: 24px;
+    }
+    h1 {
+      margin: 0 0 12px;
+      font-size: 24px;
+      line-height: 1.35;
+      color: var(--text);
+      font-weight: 700;
+    }
+    .meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 20px;
+      font-size: 13px;
+      color: var(--text-sub);
+    }
+    .meta span strong {
+      color: var(--text);
+      font-weight: 600;
+    }
+    .summary-box {
+      background-color: var(--accent-soft);
+      border: 1px solid #eed6bc;
+      border-radius: 12px;
+      padding: 16px 18px;
+      margin-bottom: 24px;
+    }
+    .summary-title {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--accent);
+      margin: 0 0 8px;
+    }
+    .summary-box ul {
+      margin: 0;
+      padding-left: 18px;
+    }
+    .summary-box li {
+      margin: 4px 0;
+      font-size: 14px;
+    }
+    h2 {
+      margin: 26px 0 10px;
+      font-size: 17px;
+      line-height: 1.45;
+      color: var(--text);
+      font-weight: 700;
+      padding-left: 10px;
+      border-left: 3.5px solid var(--accent);
+    }
+    p {
+      margin: 0 0 12px;
+      text-align: justify;
+    }
+    ul {
+      margin: 0 0 14px;
+      padding-left: 20px;
+    }
+    li {
+      margin: 6px 0;
+    }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 13px;
+      background-color: var(--surface-soft);
+      padding: 1px 6px;
+      border-radius: 4px;
+      color: #6a4427;
+      word-break: break-all;
+    }
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      margin: 10px 0 16px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13.5px;
+      min-width: 520px;
+    }
+    th, td {
+      text-align: left;
+      vertical-align: top;
+      padding: 10px 12px;
+      border-bottom: 1px solid var(--border);
+    }
+    th {
+      background-color: var(--surface-soft);
+      color: var(--text);
+      font-weight: 600;
+    }
+    tr:last-child td {
+      border-bottom: none;
+    }
+    a {
+      color: var(--accent);
+      text-decoration: underline;
+      word-break: break-all;
+    }
+    .contact-card {
+      background-color: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px 18px;
+      margin-top: 8px;
+    }
+    .contact-card p {
+      margin: 4px 0;
+    }
+    .footer {
+      margin-top: 28px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--text-sub);
+      text-align: right;
+    }
+    @media (max-width: 600px) {
+      .wrap {
+        padding: 12px 10px 28px;
+      }
+      .doc {
+        padding: 20px 16px;
+        border-radius: 12px;
+      }
+      h1 {
+        font-size: 20px;
+      }
+    }
+    @media print {
+      body {
+        background-color: #ffffff;
+      }
+      .wrap {
+        padding: 0;
+        max-width: none;
+      }
+      .doc {
+        border: none;
+        box-shadow: none;
+        padding: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <article class="doc">
+      <header class="doc-header">
+        <h1>《式神小院》隐私政策</h1>
+        <div class="meta">
+          <span><strong>应用名称：</strong>式神小院</span>
+          <span><strong>应用包名：</strong><code>com.rhythmwrist.watch.shikigami</code></span>
+          <span><strong>开发者：</strong>floyd</span>
+          <span><strong>运行平台：</strong>HarmonyOS 智能穿戴设备</span>
+          <span><strong>更新日期：</strong>2026年11月30日</span>
+          <span><strong>生效日期：</strong>2026年11月30日</span>
+        </div>
+      </header>
+
+      <section class="summary-box" aria-label="核心摘要">
+        <p class="summary-title">隐私保护核心摘要</p>
+        <ul>
+          <li>本应用以单机离线运行为主，无需注册或登录开发者自建账号，未设立开发者自有云端数据服务器。</li>
+          <li>您的互动进度、角色陪伴状态、场景装饰配置及偏好设置等运行数据，均仅保存在您设备本地的应用沙箱存储中。</li>
+          <li>本应用仅向系统申请「震动权限（<code>ohos.permission.VIBRATE</code>）」用于交互触觉反馈，不申请定位、通讯录、麦克风、相机、存储或健康等敏感个人权限。</li>
+          <li>本应用未接入任何第三方广告、行为统计分析、崩溃监控或社交分享 SDK；仅在您主动购买或恢复应用内可选虚拟权益时，调用华为应用内支付服务（IAP Kit）。</li>
+        </ul>
+      </section>
+
+      <p>
+        欢迎使用由 <strong>floyd</strong>（以下简称“我们”）开发并提供的 HarmonyOS 智能穿戴应用<strong>《式神小院》</strong>（以下简称“本应用”）。我们高度重视您的个人信息与隐私安全，严格遵守《中华人民共和国个人信息保护法》《中华人民共和国网络安全法》及华为 HarmonyOS 应用隐私合规相关规范。在您首次使用本应用前，请仔细阅读并充分理解本《隐私政策》。
+      </p>
+      <p>
+        当您在应用内点击“同意”或开始使用本应用提供的功能服务时，即表示您已充分理解并同意本《隐私政策》的全部内容；若您不同意本《隐私政策》，可点击“不同意”关闭并退出本应用，或通过卸载本应用停止使用。
+      </p>
+
+      <h2>一、我们如何收集和使用您的信息</h2>
+      <p>
+        遵循合法、正当、必要和最小化原则，本应用仅在实现以下具体功能模块所需的最小范围内处理必要信息：
+      </p>
+      <ul>
+        <li>
+          <strong>1. 基础离线互动与本地状态保存模块</strong><br>
+          本应用的核心互动功能（包括首页庭院场景展示、角色状态查看、照料互动、召唤与孵蛋功能、图鉴模块、日常任务模块、装饰布置与设置模块）完全在您的穿戴设备本地运行。为确保您下次打开应用时能够延续先前的状态进度，本应用会在设备本地沙箱中记录您的应用进度数据（如虚拟数值、角色状态、图鉴解锁记录、任务完成进度、装饰样式选择、本地时间锚点、震动反馈开关状态以及您已同意隐私政策的确认标记）。上述数据仅用于本地功能正常运行，不会上传至任何开发者服务器。
+        </li>
+        <li>
+          <strong>2. 可选应用内购买与权益恢复模块（HarmonyOS IAP Kit）</strong><br>
+          本应用在部分功能模块中提供可选的非消耗型应用内虚拟权益（包括稻草人装饰全套礼包、坐垫装饰全套礼包、饭桌装饰全套礼包、阴阳师之力特权权益）。仅当您主动点击购买、打开包含价格展示的购买确认弹窗，或在首次安装/卸载重装后触发已购权益恢复时，本应用会调用华为应用内支付服务接口（<code>@kit.IAPKit</code>）查询商品信息、发起支付流程或查询当前华为账号名下已购非消耗型权益记录。本应用仅在本地解析返回结果中的商品标识（<code>productId</code>）及防重发所需的本地状态标记，用于为您解锁对应虚拟权益模块，<strong>不会收集、获取或存储您的华为账号密码、姓名、身份证件号、手机号码、银行卡号或账单明细等个人身份及金融敏感信息</strong>。
+        </li>
+        <li>
+          <strong>3. 无需提供的信息说明</strong><br>
+          本应用不提供账号注册功能，不读取设备 IMEI、OAID、MAC 地址等硬件识别码，也不收集您的通讯录、位置信息、生理健康数据、日志信息或个人生物特征信息。
+        </li>
+      </ul>
+
+      <p>本应用在设备本地沙箱中使用系统首选项（Preferences）存储以下两项本地配置数据：</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>本地存储标识</th>
+              <th>存储内容说明</th>
+              <th>存储位置与用途</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><code>shikigami_store</code></td>
+              <td>隐私政策同意标记、本地应用进度、角色状态、装饰配置、图鉴与任务进度、震动开关设置</td>
+              <td>仅存于本设备应用本地沙箱，用于本地状态恢复与界面设置保存</td>
+            </tr>
+            <tr>
+              <td><code>shikigami_iap</code></td>
+              <td>本地初始化标记（<code>app_initialized</code>）</td>
+              <td>仅存于本设备应用本地沙箱，用于在卸载重装后触发一次已购非消耗型权益自动恢复</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>二、系统权限申请与使用说明</h2>
+      <p>
+        为提供更贴合智能穿戴设备的操作体验，本应用在运行过程中仅声明并申请以下 1 项系统权限：
+      </p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>权限名称</th>
+              <th>系统权限标识</th>
+              <th>使用目的与场景</th>
+              <th>权限管理与关闭方式</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>震动权限</td>
+              <td><code>ohos.permission.VIBRATE</code></td>
+              <td>在您点击界面按钮、切换场景或完成互动操作时，提供短暂的触觉震动反馈</td>
+              <td>您可在应用内「设置」模块点击铃铛按钮随时关闭震动反馈；关闭后不影响应用其它核心功能使用</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        除上述震动权限外，本应用不会向操作系统申请定位、相机、麦克风、相册、蓝牙、联系人或身体传感器等任何其它系统权限。
+      </p>
+
+      <h2>三、第三方服务与系统能力接入说明</h2>
+      <p>
+        为保障应用内购买与权益恢复功能的正常可用，本应用集成了华为系统能力服务。本应用<strong>未接入</strong>任何第三方广告投放 SDK、统计分析 SDK、崩溃上报 SDK 或社交分享 SDK。具体接入情况如下：
+      </p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>服务 / SDK 名称</th>
+              <th>所属运营方</th>
+              <th>使用目的与触发场景</th>
+              <th>处理信息说明</th>
+              <th>官方隐私说明</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>华为应用内支付服务<br>（HarmonyOS IAP Kit / <code>@kit.IAPKit</code>）</td>
+              <td>华为软件技术有限公司</td>
+              <td>在购买确认弹窗查询商品价格、用户主动发起应用内商品购买、以及首启/重装恢复已购非消耗型权益时调用</td>
+              <td>由华为应用内支付服务按华为账号及支付协议处理订单与支付验证；本应用仅在本地读取商品标识（<code>productId</code>）与订单恢复凭证用于解锁权益，不收集及上传个人身份信息</td>
+              <td><a href="https://consumer.huawei.com/cn/privacy/privacy-policy/" target="_blank" rel="noopener noreferrer">华为消费者业务隐私声明</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>四、信息的存储与安全保护</h2>
+      <ul>
+        <li><strong>存储地点：</strong>您的所有本地应用数据均存储在您本人设备内部的应用私有沙箱目录中，受 HarmonyOS 系统级沙箱隔离保护，不传输至境外或任何第三方服务器。</li>
+        <li><strong>存储期限：</strong>本地数据将在您持续使用本应用期间保留在设备本地。当您卸载本应用或在系统设置中清除本应用数据时，上述本地存储数据将随应用沙箱一并被彻底清除（您通过华为账号已购买的非消耗型虚拟权益记录由华为应用内支付服务依法留存，以便您后续恢复权益）。</li>
+        <li><strong>安全措施：</strong>本应用遵循数据最小化与最小权限设计原则，仅使用系统官方提供的安全存储接口（<code>@kit.ArkData</code>）与标准支付接口（<code>@kit.IAPKit</code>），最大程度降低信息泄露与滥用风险。</li>
+      </ul>
+
+      <h2>五、我们如何共享、转让和公开披露信息</h2>
+      <p>
+        鉴于本应用不收集个人身份信息且所有运行记录均保存在设备本地，我们不会向任何公司、组织或个人出售、共享、转让或公开披露您的个人信息，但以下法定情形除外：
+      </p>
+      <ul>
+        <li>事先获得您的明确授权或同意（例如您主动发起华为应用内购买并授权华为支付服务处理交易验证）；</li>
+        <li>根据适用的法律法规、法律程序、诉讼争议解决或行政司法机关依法提出的强制性要求。</li>
+      </ul>
+
+      <h2>六、您的权利</h2>
+      <p>您对本应用涉及的个人数据与权限享有以下控制权：</p>
+      <ul>
+        <li><strong>查阅隐私政策：</strong>您可随时在本应用内「设置」模块点击卷轴图标进入隐私政策页面重新查阅简明告知，或通过本网页查阅完整版《隐私政策》。</li>
+        <li><strong>调整或撤回授权：</strong>您可在应用内「设置」模块随时开启或关闭触觉震动反馈；在「隐私政策」页面撤回同意或选择不同意并退出应用（撤回同意后，您可停止继续使用本应用）。</li>
+        <li><strong>删除本地数据：</strong>您可以通过在穿戴设备系统设置中选择“清除应用数据”，或直接卸载《式神小院》，即可彻底删除本应用保存在您设备本地沙箱中的全部运行数据与设置记录。</li>
+        <li><strong>恢复已购权益：</strong>如果您曾在当前华为账号下购买过本应用的非消耗型虚拟权益，在更换设备或卸载重装本应用并登录同一华为账号后，应用将自动向华为应用内支付服务查询并为您恢复对应权益。</li>
+      </ul>
+
+      <h2>七、未成年人保护</h2>
+      <p>
+        我们非常重视对未成年人个人信息的保护。根据相关法律法规规定，若您是未满 18 周岁的未成年人（特别是未满 14 周岁的儿童），建议您在父母或其他监护人的陪同与指导下阅读本《隐私政策》及使用本应用。本应用未设立账号体系且不主动收集任何未成年人个人身份信息；涉及应用内虚拟权益购买的功能模块，需在监护人知情、同意并完成华为账号支付验证后方可进行。若监护人发现未成年人在未经许可的情况下进行了相关消费操作，可通过华为官方支付客服渠道或本政策预留的联系邮箱与我们联系协助处理。
+      </p>
+
+      <h2>八、隐私政策的更新与通知</h2>
+      <p>
+        随着本应用功能模块的优化或相关法律法规的更新，我们可能会适时对本《隐私政策》进行修订。未经您明确同意，我们不会削减您按照本《隐私政策》所应享有的权利。当本政策发生重要变更时，我们会在更新版本后通过更新页面发布日期及应用内提示等方式向您说明变更内容。
+      </p>
+
+      <h2>九、如何联系我们</h2>
+      <p>
+        如果您对本《隐私政策》内容、本地数据处理或本应用的隐私保护有任何疑问、意见、建议或投诉反馈，欢迎随时通过以下方式与我们联系。我们将在收到您的反馈并核实相关情况后，于 <strong>15 个工作日内</strong> 予以受理并回复：
+      </p>
+      <div class="contact-card">
+        <p><strong>应用名称：</strong>式神小院</p>
+        <p><strong>开发者名称：</strong>floyd</p>
+        <p><strong>联系邮箱：</strong><a href="mailto:floydcash@qq.com">floydcash@qq.com</a></p>
+      </div>
+
+      <footer class="footer">
+        《式神小院》开发者（floyd） · 最后更新：2026年11月30日
+      </footer>
+    </article>
+  </main>
+</body>
+</html>
